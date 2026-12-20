@@ -38,5 +38,5 @@ integration into real-time loops.
   - Support for both **Heartbeat** and **Guarding** monitoring modes.
   - Unified fault detection for nodes failing to answer or entering wrong states.
   
-##Sample Usage
+## Sample Usage
 ![sample](samples/Sample Usage.png)
