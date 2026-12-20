@@ -1,0 +1,20 @@
+<Configuration>
+  <Target name="My Computer">
+    <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="Master.lvclass:Process Monitoring.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="8104" displayName="Probe"/>
+          <SignalUID value="8581"/>
+          <SignalUID value="8476"/>
+        </Generic>
+      </Probes>
+    </VI>
+  </Target>
+</Configuration>

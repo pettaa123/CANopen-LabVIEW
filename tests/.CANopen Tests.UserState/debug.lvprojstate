@@ -1,0 +1,115 @@
+<Configuration>
+  <Target name="My Computer">
+    <EnableDebuggingForAllVIs>0</EnableDebuggingForAllVIs>
+    <VI name="Master.lvclass:Add Custom PDO COB.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="533"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="Master.lvclass:NMT Try Expire.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="628"/>
+          <SignalUID value="1883"/>
+          <SignalUID value="2702"/>
+          <SignalUID value="887"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="Master.lvclass:Set SDO Timeout.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="935"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="Test NMT Events.lvclass:test NMT Confirmed.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="604"/>
+          <SignalUID value="585"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="Test NMT Events.lvclass:test NMT not reached event.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="1694"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="Test PDO.lvclass:test Default PDO Received Event Node 5.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="440"/>
+        </Generic>
+      </Probes>
+    </VI>
+    <VI name="Test PDO.lvclass:test Inter Node Collision Prevention.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+        </Generic>
+        <Smart>
+          <Probe signalUID="1461" menuID="-1" itemID="-1" path="C:\Program Files\National Instruments\LabVIEW 2026\vi.lib\_probes\default\ConditionalErrorProbe.vi"/>
+        </Smart>
+      </Probes>
+    </VI>
+    <VI name="Test PDO.lvclass:test Remapped Default PDO Received Event Node1.vi">
+      <Breakpoints>
+        <NodeIndexes>
+        </NodeIndexes>
+        <SignalIndexes>
+        </SignalIndexes>
+      </Breakpoints>
+      <Probes>
+        <Generic>
+          <SignalUID value="2229"/>
+        </Generic>
+      </Probes>
+    </VI>
+  </Target>
+</Configuration>
