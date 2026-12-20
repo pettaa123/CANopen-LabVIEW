@@ -39,4 +39,4 @@ integration into real-time loops.
   - Unified fault detection for nodes failing to answer or entering wrong states.
   
 ## Sample Usage
-![sample](samples/Sample Usage.png)
+![simple_sample](samples/simple_sample_usage.png)
