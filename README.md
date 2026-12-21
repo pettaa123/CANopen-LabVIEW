@@ -38,5 +38,30 @@ integration into real-time loops.
   - Support for both **Heartbeat** and **Guarding** monitoring modes.
   - Unified fault detection for nodes failing to answer or entering wrong states.
   
+## Events
+
+All events fire synchronously inside `Tick`. As always make sure your created events don't go out of scope so choose wisely where to call `Init Events.vi`
+- `Node Seen`
+- `NMT State Changed`
+- `NMT Confirmed`
+- `NMT Not Reached`
+- `Monitoring.FaultChanged`
+- `EMCY Raised`
+- `EMCY Cleared`
+- `PDO Received`
+- `SDO Completed`
+- `SDO Failed`
+
+## Prerequisites
+
+- LabVIEW 2020
+- **(Optional) LUnit Test Framework** – [GitHub Repository](https://github.com/Astemes/astemes-lunit)
+
+## Install
+
+Use vipm installer
+
+  
 ## Sample Usage
 ![simple_sample](samples/simple_sample_usage.png)
+![simple_sample_sync](samples/simple_sample_usage_sync.png)

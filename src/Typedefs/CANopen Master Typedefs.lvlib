@@ -11,10 +11,10 @@
 	<Item Name="EMCY Error Code.ctl" Type="VI" URL="../EMCY Error Code.ctl"/>
 	<Item Name="Master Events.ctl" Type="VI" URL="../Master Events.ctl"/>
 	<Item Name="Monitoring Fault.ctl" Type="VI" URL="../Monitoring Fault.ctl"/>
-	<Item Name="Monitoring Mode.ctl" Type="VI" URL="../../Master/Monitoring Mode.ctl"/>
+	<Item Name="Monitoring Mode.ctl" Type="VI" URL="../Monitoring Mode.ctl"/>
 	<Item Name="NMT Command.ctl" Type="VI" URL="../NMT Command.ctl"/>
 	<Item Name="NMT State Description.vi" Type="VI" URL="../NMT State Description.vi"/>
-	<Item Name="NMT State.ctl" Type="VI" URL="../../Master/NMT State.ctl"/>
+	<Item Name="NMT State.ctl" Type="VI" URL="../NMT State.ctl"/>
 	<Item Name="PDO Slot.ctl" Type="VI" URL="../PDO Slot.ctl"/>
 	<Item Name="Pending SDO Request.ctl" Type="VI" URL="../Pending SDO Request.ctl"/>
 	<Item Name="RX Kind.ctl" Type="VI" URL="../RX Kind.ctl"/>

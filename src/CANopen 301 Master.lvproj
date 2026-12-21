@@ -16,11 +16,19 @@
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="Node Record.lvclass" Type="LVClass" URL="../Node Record/Node Record.lvclass"/>
 		<Item Name="Route Table.lvclass" Type="LVClass" URL="../Route Table/Route Table.lvclass"/>
-		<Item Name="Test1.vi" Type="VI" URL="../../tests/Test1.vi"/>
 		<Item Name="SDO Engine.lvlib" Type="Library" URL="../SDO Engine/SDO Engine.lvlib"/>
 		<Item Name="CANopen Master Typedefs.lvlib" Type="Library" URL="../Typedefs/CANopen Master Typedefs.lvlib"/>
 		<Item Name="CANopen 301 Master.lvclass" Type="LVClass" URL="../Master/CANopen 301 Master.lvclass"/>
-		<Item Name="Dependencies" Type="Dependencies"/>
+		<Item Name="Dependencies" Type="Dependencies">
+			<Item Name="vi.lib" Type="Folder">
+				<Item Name="Error Cluster From Error Code.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/error.llb/Error Cluster From Error Code.vi"/>
+				<Item Name="Space Constant.vi" Type="VI" URL="/&lt;vilib&gt;/dlg_ctls.llb/Space Constant.vi"/>
+				<Item Name="LVStringsAndValuesArrayTypeDef_U32.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVStringsAndValuesArrayTypeDef_U32.ctl"/>
+				<Item Name="Enum to Array of Enums.vim" Type="VI" URL="/&lt;vilib&gt;/numeric/Enum to Array of Enums.vim"/>
+				<Item Name="High Resolution Relative Seconds.vi" Type="VI" URL="/&lt;vilib&gt;/Utility/High Resolution Relative Seconds.vi"/>
+				<Item Name="LVMapReplaceAction.ctl" Type="VI" URL="/&lt;vilib&gt;/Utility/miscctls.llb/LVMapReplaceAction.ctl"/>
+			</Item>
+		</Item>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>
 </Project>
