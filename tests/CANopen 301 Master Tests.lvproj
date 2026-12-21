@@ -15,6 +15,7 @@
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="Test Master.lvclass" Type="LVClass" URL="../Test Master/Test Master.lvclass"/>
 		<Item Name="Test NMT Events.lvclass" Type="LVClass" URL="../Test NMT Events/Test NMT Events.lvclass"/>
+		<Item Name="Test Node Monitoring.lvclass" Type="LVClass" URL="../Test Node Monitoring/Test Node Monitoring.lvclass"/>
 		<Item Name="Test PDO.lvclass" Type="LVClass" URL="../Test PDO/Test PDO.lvclass"/>
 		<Item Name="Test Request NMT.lvclass" Type="LVClass" URL="../Test Request NMT/Test Request NMT.lvclass"/>
 		<Item Name="Test Request SDO Download.lvclass" Type="LVClass" URL="../Test Request SDO Download/Test Request SDO Download.lvclass"/>

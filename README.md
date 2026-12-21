@@ -45,7 +45,7 @@ All events fire synchronously inside `Tick`. As always make sure your created ev
 - `NMT State Changed`
 - `NMT Confirmed`
 - `NMT Not Reached`
-- `Monitoring.FaultChanged`
+- `Monitoring Failed`
 - `EMCY Raised`
 - `EMCY Cleared`
 - `PDO Received`
