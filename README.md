@@ -61,6 +61,9 @@ All events fire synchronously inside `Tick`. As always make sure your created ev
 
 Use vipm installer
 
+## Palette
+
+![palette](doc/palette.png)
   
 ## Sample Usage
 ![simple_sample](samples/simple_sample_usage.png)
