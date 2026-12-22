@@ -7,6 +7,7 @@
 
 </Property>
 	<Item Name="CAN Frame.ctl" Type="VI" URL="../CAN Frame.ctl"/>
+	<Item Name="Decode Payload.vi" Type="VI" URL="../Decode Payload.vi"/>
 	<Item Name="EMCY Error Code Description.vi" Type="VI" URL="../EMCY Error Code Description.vi"/>
 	<Item Name="EMCY Error Code.ctl" Type="VI" URL="../EMCY Error Code.ctl"/>
 	<Item Name="Master Events.ctl" Type="VI" URL="../Master Events.ctl"/>
@@ -23,4 +24,14 @@
 	<Item Name="SDO Channel.ctl" Type="VI" URL="../SDO Channel.ctl"/>
 	<Item Name="SDO Direction.ctl" Type="VI" URL="../SDO Direction.ctl"/>
 	<Item Name="SDO Phase.ctl" Type="VI" URL="../../SDO Engine/SDO Phase.ctl"/>
+	<Item Name="To DBL.vi" Type="VI" URL="../To DBL.vi"/>
+	<Item Name="To I8.vi" Type="VI" URL="../To I8.vi"/>
+	<Item Name="To I16.vi" Type="VI" URL="../To I16.vi"/>
+	<Item Name="To I32.vi" Type="VI" URL="../To I32.vi"/>
+	<Item Name="To I64.vi" Type="VI" URL="../To I64.vi"/>
+	<Item Name="To SGL.vi" Type="VI" URL="../To SGL.vi"/>
+	<Item Name="To U8.vi" Type="VI" URL="../To U8.vi"/>
+	<Item Name="To U16.vi" Type="VI" URL="../To U16.vi"/>
+	<Item Name="To U32.vi" Type="VI" URL="../To U32.vi"/>
+	<Item Name="To U64.vi" Type="VI" URL="../To U64.vi"/>
 </Library>

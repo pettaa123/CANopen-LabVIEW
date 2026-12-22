@@ -14,6 +14,7 @@
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
 		<Item Name="Sample Read CAN Adapter.vi" Type="VI" URL="../Sample Read CAN Adapter.vi"/>
+		<Item Name="Sample SDO Upload.vi" Type="VI" URL="../Sample SDO Upload.vi"/>
 		<Item Name="Sample Usage SYNC.vi" Type="VI" URL="../Sample Usage SYNC.vi"/>
 		<Item Name="Sample Usage.vi" Type="VI" URL="../Sample Usage.vi"/>
 		<Item Name="Sample Write CAN Adapter.vi" Type="VI" URL="../Sample Write CAN Adapter.vi"/>

@@ -26,7 +26,6 @@ integration into real-time loops.
   - Native support for the four predefined TPDOs (1–4).
   - Extensible routing table allows for **Custom PDOs** (PDO ≥ 5) without
     altering core logic.
-  - Route-table-first precedence to ensure absolute truth on the wire.
 
 - **Decoupled SYNC Production**
   - Independent SYNC producer with microsecond-precision period configuration.
@@ -40,7 +39,7 @@ integration into real-time loops.
   
 ## Events
 
-All events fire synchronously inside `Tick`. As always make sure your created events don't go out of scope so choose wisely where to call `Init Events.vi`
+All events fire synchronously inside `Tick`. As always make sure your created events don't go out of scope so choose wisely where you call `Init Events.vi`
 - `Node Seen`
 - `NMT State Changed`
 - `NMT Confirmed`
