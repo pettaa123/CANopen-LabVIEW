@@ -54,7 +54,7 @@ All events fire synchronously inside `Tick`. As always make sure your created ev
 ## Prerequisites
 
 - LabVIEW 2020
-- **(Optional) LUnit Test Framework** – [GitHub Repository](https://github.com/Astemes/astemes-lunit)
+- (Optional) [LUnit Test Framework](https://github.com/Astemes/astemes-lunit)
 
 ## Install
 
@@ -62,7 +62,7 @@ Use vipm installer
 
 ## Palette
 
-![palette](doc/palette.png)
+![palette](doc/301/palette.png)
   
 ## Sample Usage
 ![simple_sample](samples/simple_sample_usage.png)
