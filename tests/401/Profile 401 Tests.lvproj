@@ -13,9 +13,9 @@
 		<Property Name="server.vi.callsEnabled" Type="Bool">true</Property>
 		<Property Name="server.vi.propertiesEnabled" Type="Bool">true</Property>
 		<Property Name="specify.custom.address" Type="Bool">false</Property>
-		<Item Name="Profile 401.lvclass" Type="LVClass" URL="../../../src/401/Profile 401/Profile 401.lvclass"/>
 		<Item Name="Test Profile 401 Specification.lvclass" Type="LVClass" URL="../Test Profile 401 Specification/Test Profile 401 Specification.lvclass"/>
 		<Item Name="Test Profile 401.lvclass" Type="LVClass" URL="../Test Profile 401/Test Profile 401.lvclass"/>
+		<Item Name="test401.vi" Type="VI" URL="../test401.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>

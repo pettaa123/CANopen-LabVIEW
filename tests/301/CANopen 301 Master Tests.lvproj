@@ -22,6 +22,7 @@
 		<Item Name="Test Request SDO Upload.lvclass" Type="LVClass" URL="../Test Request SDO Upload/Test Request SDO Upload.lvclass"/>
 		<Item Name="Test SYNC.lvclass" Type="LVClass" URL="../Test SYNC/Test SYNC.lvclass"/>
 		<Item Name="Test Utilities.lvclass" Type="LVClass" URL="../Test Utilities/Test Utilities.lvclass"/>
+		<Item Name="Test1.vi" Type="VI" URL="../Test1.vi"/>
 		<Item Name="Dependencies" Type="Dependencies"/>
 		<Item Name="Build Specifications" Type="Build"/>
 	</Item>

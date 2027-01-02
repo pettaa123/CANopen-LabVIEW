@@ -1,5 +1,5 @@
 # CANopen CiA 301 Master Library
-
+[![Image](https://www.vipm.io/package/peter_canopen_cia_301_master/badge.svg?metric=installs)](https://www.vipm.io/package/peter_canopen_cia_301_master/) [![Image](https://www.vipm.io/package/peter_canopen_cia_301_master/badge.svg?metric=stars)](https://www.vipm.io/package/peter_canopen_cia_301_master/)
 A thin, high-performance implementation of a CANopen Master, designed for
 deterministic, synchronous operation. The library follows a "pump" architecture —
 completely devoid of internal timers or asynchronous threads — making it ideal for
@@ -65,5 +65,13 @@ Use vipm installer
 ![palette](doc/301/palette.png)
   
 ## Sample Usage
-![simple_sample](samples/simple_sample_usage.png)
-![simple_sample_sync](samples/simple_sample_usage_sync.png)
+![simple_sample](samples/301/simple_sample_usage.png)
+![simple_sample_sync](samples/301/simple_sample_usage_sync.png)
+
+##Profiles
+
+#401
+
+This thin library implements the CiA 401 profile, decoding analog and digital I/O from a CANopen master's PDO received event into raw, timestamped snapshots.
+
+#402 tba

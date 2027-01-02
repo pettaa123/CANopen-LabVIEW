@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-12-21 11:00:53" Modified_Date="2026-12-23 11:20:20" Creator="tupp_js" Comments="" ID="fd08513a81c3df6cd66aee9abd37b0ee">
+<VI_Package_Builder_Settings Version="2020.1" Created_Date="2026-12-21 11:00:53" Modified_Date="2027-01-02 18:09:41" Creator="tupp_js" Comments="" ID="d83afea047c888ef33407a37f9c6e1d2">
   <Library_General_Settings>
-    <Package_File_Name>CANopen_CiA_301_Master</Package_File_Name>
-    <Library_Version>1.0.0.4</Library_Version>
+    <Package_File_Name>peter_CANopen_CiA_301_Master</Package_File_Name>
+    <Library_Version>1.0.0.5</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>..\..\src\301</Library_Source_Folder>
     <Library_Output_Folder>.</Library_Output_Folder>
@@ -32,41 +32,41 @@
       <One_Line_Description_Summary>CANopen CiA 301 Master</One_Line_Description_Summary>
       <Description>A thin, high-performance implementation of a CANopen Master, designed for deterministic, synchronous operation. The library follows a "pump" architecture - completely devoid of internal timers or asynchronous threads - making it ideal for integration into real-time loops.
 
-• Synchronous "Pump" Design
-	• Pure data-in/data-out architecture: the master updates its state only when &lt;color=#D9534F&gt;Tick is called.
-	• Decoupled hardware access via an &lt;color=#D9534F&gt;Outbox pattern: the library produces arrays of CAN frames for an external writer to handle.
-• Complete SDO Engine
-	• Supports both Classic (Segmented) and Block (Windowed) transfers.
-	• Bidirectional support: both SDO Uploads and Downloads.
-• NMT &amp; Node Management
-	• Full support for NMT state transitions (Reset, Start, Pre-Operational, etc.).
-	• Automatic node discovery via bus traffic and explicit node registration.
-	• Broadcast and unicast NMT command support.
-• Flexible PDO Routing
-	• Native support for the four predefined TPDOs (1-4).
-	• Extensible routing table allows for Custom PDOs (PDO &gt;= 5) without altering core logic.
-• Decoupled SYNC Production
-	• Independent SYNC producer with microsecond-precision period configuration.
-	• Configurable payload: supports either empty frames (DLC 0) or sequence counters (DLC 1) with customizable wrap-around values.
-• Health &amp; Monitoring
-	• Integrated inactivity monitoring (SDO Timeouts).
-	• Support for both Heartbeat and Guarding monitoring modes.
-	• Unified fault detection for nodes failing to answer or entering wrong states.
+- Synchronous "Pump" Design
+- Pure data-in/data-out architecture: the master updates its state only when &lt;color=#D9534F&gt;Tick is called.
+- Decoupled hardware access via an &lt;color=#D9534F&gt;Outbox pattern: the library produces arrays of CAN frames for an external writer to handle.
+- Complete SDO Engine
+- Supports both Classic (Segmented) and Block (Windowed) transfers.
+- Bidirectional support: both SDO Uploads and Downloads.
+- NMT &amp; Node Management
+- Full support for NMT state transitions (Reset, Start, Pre-Operational, etc.).
+- Automatic node discovery via bus traffic and explicit node registration.
+- Broadcast and unicast NMT command support.
+- Flexible PDO Routing
+- Native support for the four predefined TPDOs (1-4).
+- Extensible routing table allows for Custom PDOs (PDO &gt;= 5) without altering core logic.
+- Decoupled SYNC Production
+- Independent SYNC producer with microsecond-precision period configuration.
+- Configurable payload: supports either empty frames (DLC 0) or sequence counters (DLC 1) with customizable wrap-around values.
+- Health &amp; Monitoring
+- Integrated inactivity monitoring (SDO Timeouts).
+- Support for both Heartbeat and Guarding monitoring modes.
+- Unified fault detection for nodes failing to answer or entering wrong states.
 All events fire synchronously inside &lt;color=#D9534F&gt;Tick. As always, make sure your created events do not go out of scope, so choose carefully where you call &lt;color=#D9534F&gt;Init Events.vi.
-• &lt;color=#2E7D32&gt;Node Seen
-• &lt;color=#2E7D32&gt;NMT State Changed
-• &lt;color=#2E7D32&gt;NMT Confirmed
-• &lt;color=#D9534F&gt;NMT Not Reached
-• &lt;color=#D9534F&gt;Monitoring Failed
-• &lt;color=#D9534F&gt;EMCY Raised
-• &lt;color=#2E7D32&gt;EMCY Cleared
-• &lt;color=#005A9C&gt;PDO Received
-• &lt;color=#2E7D32&gt;SDO Completed
-• &lt;color=#D9534F&gt;SDO Failed</Description>
+- &lt;color=#2E7D32&gt;Node Seen
+- &lt;color=#2E7D32&gt;NMT State Changed
+- &lt;color=#2E7D32&gt;NMT Confirmed
+- &lt;color=#D9534F&gt;NMT Not Reached
+- &lt;color=#D9534F&gt;Monitoring Failed
+- &lt;color=#D9534F&gt;EMCY Raised
+- &lt;color=#2E7D32&gt;EMCY Cleared
+- &lt;color=#005A9C&gt;PDO Received
+- &lt;color=#2E7D32&gt;SDO Completed
+- &lt;color=#D9534F&gt;SDO Failed</Description>
       <Copyright/>
       <Packager>Peter</Packager>
       <URL>https://github.com/pettaa123/CANopen-LabVIEW</URL>
-      <Release_Notes>Added Transfer ID output to SDO Request vis.</Release_Notes>
+      <Release_Notes>Updated VI Icons.</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
@@ -548,7 +548,7 @@ All events fire synchronously inside &lt;color=#D9534F&gt;Tick. As always, make 
         <Path>..\..\src\301\Typedefs\EMCY Error Code Description.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>1F4CD715F40E4009500B6821F71FFD2D</GUID>
+      <GUID>A1058FAC508D88ED53C210D8146DCC9D</GUID>
     </Functions_Palette_Data>
     <Controls_Palette_Data>
       <Parent_Palette_Index>-1</Parent_Palette_Index>
@@ -625,7 +625,7 @@ All events fire synchronously inside &lt;color=#D9534F&gt;Tick. As always, make 
         <Path>..\..\src\301\Typedefs\EMCY Error Code.ctl</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>AF75C78BA312E227D6DB5A82E2127EBC</GUID>
+      <GUID>448631F314733E4D038A4DA7E0CF66CA</GUID>
     </Controls_Palette_Data>
   </Library_Palette_Definition>
 </VI_Package_Builder_Settings>
